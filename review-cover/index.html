@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ee382a"><title>评价封面</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar"><h1>评价封面</h1><span class="local-note"><i></i> 图片仅在本地处理</span></header>
+<main><section class="upload-section"><input type="file" id="fileInput" accept="image/*" hidden><button class="upload-button" id="uploadButton"><span class="upload-icon">↥</span><span><strong id="uploadLabel">点击上传图片</strong><small>JPG / PNG / WebP · 最大 30 MB</small></span><span class="upload-plus">+</span></button><div class="file-meta"><span id="fileInfo">上传后可单指拖动、双指缩放</span><button id="clearButton" class="text-button" hidden>移除</button></div><p id="error" class="error" role="alert" hidden></p></section>
+<section class="workspace" aria-label="封面编辑器">
+<div class="preview-column"><div class="section-heading"><span><i class="status-dot"></i> 封面预览</span><span>1080 × 1080</span></div>
+<div class="canvas-wrap" id="dropZone"><canvas id="preview" width="1080" height="1080" aria-label="正方形评分封面预览，六边形评分整体垂直居中；上传后可单指拖动调整位置、双指缩放"></canvas><div id="emptyOverlay" class="empty-overlay" hidden aria-hidden="true"></div><div class="drop-overlay">松开，放入你的画面</div></div>
+<div class="preview-footer"><span id="previewHint">示意封面 · 上传后单指拖动、双指缩放</span><span class="ratio-tag">1:1</span></div></div>
+<aside class="controls">
+<section class="control-section"><div class="step-heading"><h2>评分</h2><span class="integer-label">整数评分</span></div><div class="score-row"><output id="scoreValue" for="score">8</output><span>/ 10</span><div class="score-description"><strong id="scoreWord">出色</strong></div></div><label class="sr-only" for="score">评分，0 至 10 分</label><input id="score" type="range" min="0" max="10" step="1" value="8"><div class="range-ticks"><span>0 · 不推荐</span><span>5 · 中规中矩</span><span>10 · 杰作</span></div></section>
+<section class="control-section crop-section"><div class="step-heading"><h2>构图</h2><button id="resetButton" class="text-button" disabled>重置</button></div><div class="zoom-row"><label for="zoom">画面缩放</label><output id="zoomValue" for="zoom">100%</output></div><input id="zoom" type="range" min="100" max="300" step="1" value="100" disabled><p class="control-help">单指拖动调整位置，双指捏合缩放；最小保持铺满。</p><div class="zoom-row"><label for="badgeSize">评分大小</label><output id="badgeSizeValue" for="badgeSize">35%</output></div><input id="badgeSize" type="range" min="18" max="40" step="1" value="35"><p class="control-help">占画面宽度的比例</p><div class="position-row"><span>评分位置</span><div class="segmented" role="group" aria-label="评分位置，整体垂直居中"><button data-corner="left" aria-pressed="true" class="selected">左侧</button><button data-corner="right" aria-pressed="false">右侧</button></div></div></section>
+<div class="export-section"><button id="exportButton" class="export-button" disabled><span>导出封面</span><span>↓</span></button><p>高清 PNG <span>·</span> 1080 × 1080 <span>·</span> 无水印</p><a id="fallbackLink" hidden target="_blank" rel="noopener">打开导出图片，长按保存 ↗</a><p id="exportStatus" role="status" class="export-status"></p></div></aside></section>
+</main><script src="app.js"></script>
+</body></html>
