@@ -1,6 +1,11 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ee382a"><title>评价封面</title><link rel="stylesheet" href="style.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ee382a"><title>评价封面</title><style>
+:root{--paper:#f4f2ec;--ink:#22221f;--muted:#777970;--red:#e63b2e;--line:#deded5}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}button,input,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}button{font:inherit;cursor:pointer}button:disabled{cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:4px}.topbar,main{width:100%;max-width:1120px;margin:auto;padding-left:28px;padding-right:28px}.topbar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line)}h1{font-size:21px;line-height:1.3;margin:0;letter-spacing:1px}.local-note{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:6px}.local-note i{width:6px;height:6px;background:#637c5e;border-radius:50%;flex-shrink:0}main{padding-bottom:24px}.upload-section{padding:16px 0}.upload-button{width:100%;min-height:52px;border:1px dashed #b8baaf;background:transparent;text-align:left;padding:10px 16px;display:flex;gap:12px;align-items:center}.upload-button:hover{background:#e9e7df;border-color:var(--ink)}.upload-icon{font-size:25px}.upload-button strong{font-size:14px;display:block}.upload-button small{display:block;font-size:11px;color:var(--muted);margin-top:4px}.upload-plus{margin-left:auto;font-size:24px;color:var(--muted)}.file-meta{min-width:0;margin-top:7px;font-size:11px;color:var(--muted);display:flex;gap:8px;align-items:center;justify-content:space-between}.file-meta>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.workspace{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,1fr);gap:28px;border-top:1px solid var(--line);padding-top:16px}.preview-column,.controls{min-width:0}.section-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;margin-bottom:10px}.section-heading>span:first-child{display:flex;align-items:center;gap:7px;font-weight:bold}.section-heading>span:last-child{color:var(--muted)}.status-dot{width:5px;height:5px;background:var(--red);border-radius:50%}.canvas-wrap{position:relative;overflow:hidden;aspect-ratio:1;background:#222621;isolation:isolate}#preview{display:block;width:100%;height:100%;touch-action:none}canvas.has-image{cursor:grab}canvas.dragging{cursor:grabbing}.empty-overlay{display:none!important}.drop-overlay{display:none;position:absolute;inset:8px;background:#e63b2eea;color:#fff;align-items:center;justify-content:center;font-weight:700;font-size:18px;border:2px dashed #fff}.is-dragover .drop-overlay{display:flex}.preview-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;color:var(--muted);font-size:11px}.ratio-tag{border:1px solid var(--line);padding:3px 6px;font-size:10px;flex-shrink:0}.controls{display:flex;flex-direction:column}.control-section{padding:0 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px}.step-heading{display:flex;align-items:center;gap:10px;margin-bottom:10px}.step-heading h2{font-size:15px;line-height:1.3;margin:0}.integer-label{margin-left:auto;font-size:11px;color:var(--muted)}.text-button{background:none;border:0;padding:6px 2px;color:#63665c;font-size:12px;text-decoration:underline;text-underline-offset:3px;flex-shrink:0}.step-heading>.text-button{margin-left:auto}.text-button:disabled{opacity:.4}.score-row{display:flex;align-items:baseline;margin:0 0 12px}.score-row output{font-size:52px;font-weight:800;letter-spacing:-2px;line-height:1;color:var(--red);font-variant-numeric:tabular-nums}.score-row>span{font-size:16px;color:var(--muted);margin-left:10px}.score-description{margin-left:auto;text-align:right;align-self:center}.score-description strong{display:block;font-size:15px}input[type=range]{--fill:80%;appearance:none;display:block;width:100%;margin:16px 0;height:6px;background:linear-gradient(to right,var(--red) var(--fill),#dadbd0 var(--fill));border-radius:3px;cursor:pointer}input[type=range]::-webkit-slider-thumb{appearance:none;width:22px;height:22px;border-radius:50%;background:var(--red);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--red)}input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--red);border:3px solid var(--paper);box-shadow:0 0 0 1px var(--red)}input[type=range]:disabled{opacity:.35;cursor:not-allowed}.range-ticks{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:10px;margin-top:8px}.zoom-row{display:flex;justify-content:space-between;font-size:12px;margin:12px 0}.zoom-row output{color:var(--muted)}.control-help{font-size:11px;color:var(--muted);margin:10px 0 12px}.position-row{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px}.segmented{display:flex;background:#e9e9e0;padding:3px;gap:3px}.segmented button{background:transparent;border:0;color:#63665c;font-size:12px;min-height:38px;padding:8px 20px}.segmented button.selected{background:var(--paper);box-shadow:0 1px 3px #0000000d;color:var(--ink)}.export-button{width:100%;min-height:48px;display:flex;justify-content:space-between;align-items:center;border:0;background:var(--red);padding:12px 16px;color:white;font-size:14px;font-weight:bold}.export-button>span:last-child{font-size:23px;font-weight:400;line-height:1}.export-button:not(:disabled):hover{background:#c52c22}.export-button:disabled{background:#dadbd1;color:#74776c}.export-section>p{font-size:11px;color:var(--muted);text-align:center;margin:9px 0}.export-section>p>span{padding:0 5px}.export-section a{font-size:12px;color:var(--red)}.export-status:empty{display:none}.error{font-size:12px;color:#bb251c;line-height:1.5;margin-bottom:0}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}[hidden]{display:none!important}
+@media(max-width:650px){.topbar,main{padding-left:16px;padding-right:16px}.topbar{min-height:54px;gap:8px}h1{font-size:18px}.local-note{font-size:10px}.upload-section{padding:12px 0}.upload-button{min-height:48px;padding:8px 12px}.upload-button small{display:none}.file-meta{font-size:10px}.workspace{display:flex;flex-direction:column;gap:10px;padding-top:12px}.preview-column{width:100%}.canvas-wrap{width:min(100%,360px);margin-inline:auto}.section-heading{font-size:11px;margin-bottom:8px}.preview-footer{padding:8px 0;font-size:10px}.controls{padding:0}.control-section{padding-bottom:14px;margin-bottom:14px}.step-heading{margin-bottom:8px}.score-row{margin-bottom:8px}.score-row output{font-size:42px}.score-description strong{font-size:13px}.zoom-row{margin:10px 0}.control-help{margin:8px 0}.export-section{padding-bottom:env(safe-area-inset-bottom,0px)}}
+
+</style></head>
 <body>
 <header class="topbar"><h1>评价封面</h1><span class="local-note"><i></i> 图片仅在本地处理</span></header>
 <main><section class="upload-section"><input type="file" id="fileInput" accept="image/*" hidden><button class="upload-button" id="uploadButton"><span class="upload-icon">↥</span><span><strong id="uploadLabel">点击上传图片</strong><small>JPG / PNG / WebP · 最大 30 MB</small></span><span class="upload-plus">+</span></button><div class="file-meta"><span id="fileInfo">上传后可单指拖动、双指缩放</span><button id="clearButton" class="text-button" hidden>移除</button></div><p id="error" class="error" role="alert" hidden></p></section>
@@ -12,5 +17,170 @@
 <section class="control-section"><div class="step-heading"><h2>评分</h2><span class="integer-label">整数评分</span></div><div class="score-row"><output id="scoreValue" for="score">8</output><span>/ 10</span><div class="score-description"><strong id="scoreWord">出色</strong></div></div><label class="sr-only" for="score">评分，0 至 10 分</label><input id="score" type="range" min="0" max="10" step="1" value="8"><div class="range-ticks"><span>0 · 不推荐</span><span>5 · 中规中矩</span><span>10 · 杰作</span></div></section>
 <section class="control-section crop-section"><div class="step-heading"><h2>构图</h2><button id="resetButton" class="text-button" disabled>重置</button></div><div class="zoom-row"><label for="zoom">画面缩放</label><output id="zoomValue" for="zoom">100%</output></div><input id="zoom" type="range" min="100" max="300" step="1" value="100" disabled><p class="control-help">单指拖动调整位置，双指捏合缩放；最小保持铺满。</p><div class="zoom-row"><label for="badgeSize">评分大小</label><output id="badgeSizeValue" for="badgeSize">35%</output></div><input id="badgeSize" type="range" min="18" max="40" step="1" value="35"><p class="control-help">占画面宽度的比例</p><div class="position-row"><span>评分位置</span><div class="segmented" role="group" aria-label="评分位置，整体垂直居中"><button data-corner="left" aria-pressed="true" class="selected">左侧</button><button data-corner="right" aria-pressed="false">右侧</button></div></div></section>
 <div class="export-section"><button id="exportButton" class="export-button" disabled><span>导出封面</span><span>↓</span></button><p>高清 PNG <span>·</span> 1080 × 1080 <span>·</span> 无水印</p><a id="fallbackLink" hidden target="_blank" rel="noopener">打开导出图片，长按保存 ↗</a><p id="exportStatus" role="status" class="export-status"></p></div></aside></section>
-</main><script src="app.js"></script>
+</main><script>
+'use strict';
+(() => {
+  const $ = id => document.getElementById(id);
+  const canvas = $('preview'), ctx = canvas.getContext('2d');
+  const state = {image:null, score:8, badgeSize:35, zoom:1, x:0, y:0, corner:'left', exportUrl:null, loadId:0};
+  const words = ['不推荐','很差','较差','欠佳','平庸','中规中矩','尚可','不错','出色','惊艳','杰作'];
+  const N = 1080;
+  const pointers = new Map();
+  const clampZoom = zoom => Math.max(1, Math.min(3, zoom));
+  function bounds(image = state.image, zoom = state.zoom) {
+    if (!image) return {w:N,h:N,bx:0,by:0};
+    const scale = Math.max(N/image.width,N/image.height)*zoom;
+    const w = image.width*scale, h = image.height*scale;
+    return {w,h,bx:(w-N)/2,by:(h-N)/2};
+  }
+  function clampPosition() { const b=bounds(); state.x=Math.min(b.bx,Math.max(-b.bx,state.x));state.y=Math.min(b.by,Math.max(-b.by,state.y)); }
+  function demo() {
+    const bg=ctx.createLinearGradient(0,0,N,N);bg.addColorStop(0,'#36493d');bg.addColorStop(.45,'#222e29');bg.addColorStop(1,'#121e1b');ctx.fillStyle=bg;ctx.fillRect(0,0,N,N);
+    ctx.save();ctx.translate(745,530);ctx.rotate(-.36);
+    for(let i=12;i>=0;i--){ctx.beginPath();ctx.ellipse(0,0,215+i*12,350+i*17,0,0,Math.PI*2);ctx.lineWidth=i===0?4:1;ctx.strokeStyle=i===0?'#9aa992':'rgba(167,192,157,.2)';ctx.stroke();}
+    const orb=ctx.createRadialGradient(-80,-100,5,0,0,265);orb.addColorStop(0,'#a7b390');orb.addColorStop(.42,'#637d60');orb.addColorStop(.74,'#314e3b');orb.addColorStop(1,'#162c23');ctx.fillStyle=orb;ctx.beginPath();ctx.ellipse(0,0,174,300,0,0,Math.PI*2);ctx.fill();ctx.restore();
+    ctx.strokeStyle='rgba(213,225,197,.14)';ctx.lineWidth=1;for(let i=0;i<12;i++){ctx.beginPath();ctx.moveTo(0,700+i*40);ctx.lineTo(N,510+i*40);ctx.stroke();}
+  }
+  function drawBadge(target) {
+    // A regular pointy-top hexagon, centered vertically in the full cover.
+    const w=N*state.badgeSize/100, radius=w/Math.sqrt(3), cy=N/2;
+    const cx=state.corner==='left'?64+w/2:N-64-w/2;
+    target.save();
+    target.beginPath();
+    for(let i=0;i<6;i++){
+      const angle=-Math.PI/2+i*Math.PI/3;
+      const x=cx+radius*Math.cos(angle), y=cy+radius*Math.sin(angle);
+      if(i===0)target.moveTo(x,y);else target.lineTo(x,y);
+    }
+    target.closePath();target.fillStyle='#e63b2e';target.fill();
+    target.fillStyle='#fff';target.textAlign='left';target.textBaseline='alphabetic';
+    const label=String(state.score), maxWidth=w*.75;
+    let fontSize=w*180/280;
+    target.font=`900 ${fontSize}px Arial,sans-serif`;
+    let metrics=target.measureText(label);
+    const inkWidth=metrics.actualBoundingBoxLeft+metrics.actualBoundingBoxRight;
+    if(inkWidth>maxWidth){
+      fontSize*=maxWidth/inkWidth;
+      target.font=`900 ${fontSize}px Arial,sans-serif`;
+      metrics=target.measureText(label);
+    }
+    // Center the visible numeral, not the font's advance width or line box.
+    const tx=cx+(metrics.actualBoundingBoxLeft-metrics.actualBoundingBoxRight)/2;
+    const ty=cy+(metrics.actualBoundingBoxAscent-metrics.actualBoundingBoxDescent)/2;
+    target.fillText(label,tx,ty);
+    target.restore();
+  }
+  function render() {
+    ctx.clearRect(0,0,N,N);ctx.fillStyle='#fff';ctx.fillRect(0,0,N,N);
+    if(state.image){const b=bounds();ctx.drawImage(state.image,(N-b.w)/2+state.x,(N-b.h)/2+state.y,b.w,b.h);}else demo();
+    drawBadge(ctx);
+  }
+  function paintRange(input) {input.style.setProperty('--fill',`${(Number(input.value)-Number(input.min))/(Number(input.max)-Number(input.min))*100}%`);}
+  function setError(message='') {$('error').textContent=message;$('error').hidden=!message;}
+  function clearExport() {if(state.exportUrl) URL.revokeObjectURL(state.exportUrl);state.exportUrl=null;$('fallbackLink').hidden=true;$('fallbackLink').removeAttribute('href');$('exportStatus').textContent='';}
+  function syncZoom() {
+    const percent = Math.round(state.zoom*100);
+    $('zoom').value=String(percent);$('zoomValue').value=`${percent}%`;paintRange($('zoom'));
+  }
+  function clearGesture() {
+    const ids=[...pointers.keys()];pointers.clear();canvas.classList.remove('dragging');
+    for(const id of ids)if(canvas.hasPointerCapture(id))canvas.releasePointerCapture(id);
+  }
+  function resetCrop() {clearGesture();state.zoom=1;state.x=0;state.y=0;clampPosition();syncZoom();render();}
+  function updateImageUI() {const ready=!!state.image;$('emptyOverlay').hidden=true;canvas.classList.toggle('has-image',ready);$('exportButton').disabled=!ready;$('zoom').disabled=!ready;$('resetButton').disabled=!ready;$('clearButton').hidden=!ready;$('uploadLabel').textContent=ready?'替换图片':'点击上传图片';$('previewHint').textContent=ready?'单指拖动 · 双指缩放':'示意封面 · 上传后单指拖动、双指缩放';}
+  async function loadFile(file) {
+    if(!file) return;
+    const id=++state.loadId;setError();clearExport();
+    if(!file.type.startsWith('image/') && !/\.(jpe?g|png|webp|gif|avif|bmp|heic|heif)$/i.test(file.name)){setError('请选择图片文件（例如 JPG、PNG 或 WebP）。');return;}
+    if(file.size>30*1024*1024){setError('图片超过 30 MB，请先缩小图片后重试。');return;}
+    const url=URL.createObjectURL(file);let decoded;
+    try {
+      decoded=new Image();decoded.decoding='async';decoded.src=url;await decoded.decode();
+      if(id!==state.loadId)return;
+      const width=decoded.naturalWidth,height=decoded.naturalHeight;
+      if(!width||!height||width*height>80000000||Math.max(width,height)>32768)throw new Error('oversized');
+      // Keep an orientation-correct, bounded working image; release original decode promptly.
+      const ratio=Math.min(1,4096/Math.max(width,height));
+      const working=document.createElement('canvas');working.width=Math.max(1,Math.round(width*ratio));working.height=Math.max(1,Math.round(height*ratio));
+      const context=working.getContext('2d');if(!context)throw new Error('decode');
+      context.drawImage(decoded,0,0,working.width,working.height);
+      if(state.image){state.image.width=1;state.image.height=1;}
+      state.image=working;$('fileInfo').textContent=`${file.name} · ${width} × ${height}`;
+      updateImageUI();resetCrop();
+    }catch(error){if(id===state.loadId)setError(error.message==='oversized'?'图片像素过大，请将图片缩小到 8000 × 8000 以内后重试。':'无法读取这张图片，请尝试 JPG、PNG 或 WebP 格式。');}
+    finally{URL.revokeObjectURL(url);if(decoded)decoded.src='';$('fileInput').value='';}
+  }
+  $('uploadButton').addEventListener('click',()=>$('fileInput').click());
+  $('fileInput').addEventListener('change',e=>loadFile(e.target.files[0]));
+  $('clearButton').addEventListener('click',()=>{state.loadId++;if(state.image){state.image.width=1;state.image.height=1;}state.image=null;clearExport();setError();$('fileInfo').textContent='上传后可单指拖动、双指缩放';updateImageUI();resetCrop();});
+  $('score').addEventListener('input',e=>{state.score=Math.max(0,Math.min(10,Math.round(Number(e.target.value))));$('scoreValue').value=state.score;$('scoreWord').textContent=words[state.score];paintRange(e.target);clearExport();render();});
+  $('badgeSize').addEventListener('input',e=>{state.badgeSize=Math.max(18,Math.min(40,Math.round(Number(e.target.value))));e.target.value=String(state.badgeSize);$('badgeSizeValue').value=`${state.badgeSize}%`;paintRange(e.target);clearExport();render();});
+  $('zoom').addEventListener('input',e=>{clearGesture();const previous=state.zoom;state.zoom=clampZoom(Number(e.target.value)/100);state.x*=state.zoom/previous;state.y*=state.zoom/previous;clampPosition();syncZoom();clearExport();render();});
+  $('resetButton').addEventListener('click',()=>{clearExport();resetCrop();});
+  document.querySelectorAll('[data-corner]').forEach(button=>button.addEventListener('click',()=>{state.corner=button.dataset.corner;document.querySelectorAll('[data-corner]').forEach(b=>{const active=b===button;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active));});clearExport();render();}));
+  function canvasPoint(event) {
+    const rect=canvas.getBoundingClientRect();
+    return {x:(event.clientX-rect.left)*N/rect.width-N/2,
+      y:(event.clientY-rect.top)*N/rect.height-N/2};
+  }
+  function pinch(points) {
+    const [a,b]=points;
+    return {x:(a.x+b.x)/2,y:(a.y+b.y)/2,distance:Math.hypot(a.x-b.x,a.y-b.y)};
+  }
+  canvas.addEventListener('pointerdown',e=>{
+    // Keep the original pair stable; an extra finger cannot replace either one.
+    if(!state.image||pointers.has(e.pointerId)||pointers.size>=2||
+      (e.pointerType==='mouse'&&e.button!==0))return;
+    pointers.set(e.pointerId,canvasPoint(e));
+    canvas.setPointerCapture(e.pointerId);canvas.classList.add('dragging');clearExport();
+  });
+  canvas.addEventListener('pointermove',e=>{
+    if(!state.image||!pointers.has(e.pointerId))return;
+    const previous=[...pointers.values()], point=canvasPoint(e);
+    const oldPoint=pointers.get(e.pointerId);pointers.set(e.pointerId,point);
+    if(pointers.size===1){
+      state.x+=point.x-oldPoint.x;state.y+=point.y-oldPoint.y;
+    }else{
+      const before=pinch(previous),after=pinch([...pointers.values()]);
+      const oldZoom=state.zoom;
+      // Coincident fingers translate only until a usable distance is available.
+      state.zoom=clampZoom(before.distance>0.001?oldZoom*after.distance/before.distance:oldZoom);
+      const ratio=state.zoom/oldZoom;
+      // Preserve the image point under the moving two-finger midpoint.
+      state.x=after.x-(before.x-state.x)*ratio;
+      state.y=after.y-(before.y-state.y)*ratio;
+    }
+    clampPosition();syncZoom();clearExport();render();
+  });
+  const stopGesture=e=>{
+    if(!pointers.delete(e.pointerId))return;
+    if(canvas.hasPointerCapture(e.pointerId))canvas.releasePointerCapture(e.pointerId);
+    // The remaining pointer already holds its latest location: no 2 → 1 jump.
+    if(!pointers.size)canvas.classList.remove('dragging');
+    clampPosition();
+  };
+  canvas.addEventListener('pointerup',stopGesture);
+  canvas.addEventListener('pointercancel',stopGesture);
+  canvas.addEventListener('lostpointercapture',stopGesture);
+  const zone=$('dropZone');let dragDepth=0;
+  zone.addEventListener('dragenter',e=>{e.preventDefault();dragDepth++;zone.classList.add('is-dragover');});
+  zone.addEventListener('dragover',e=>{e.preventDefault();e.dataTransfer.dropEffect='copy';});
+  zone.addEventListener('dragleave',()=>{if(--dragDepth<=0){dragDepth=0;zone.classList.remove('is-dragover');}});
+  zone.addEventListener('drop',e=>{e.preventDefault();dragDepth=0;zone.classList.remove('is-dragover');loadFile(e.dataTransfer.files[0]);});
+  $('exportButton').addEventListener('click',()=>{
+    if(!state.image)return;setError();$('exportButton').disabled=true;
+    canvas.toBlob(blob=>{
+      $('exportButton').disabled=!state.image;
+      if(!blob){setError('导出失败，请重试。');return;}
+      clearExport();state.exportUrl=URL.createObjectURL(blob);
+      const name=`review-cover-${state.score}-1080.png`;
+      const anchor=document.createElement('a');anchor.href=state.exportUrl;anchor.download=name;document.body.appendChild(anchor);anchor.click();anchor.remove();
+      $('fallbackLink').href=state.exportUrl;$('fallbackLink').hidden=false;$('exportStatus').textContent='封面已生成。若未自动下载，可打开图片保存。';
+    },'image/png');
+  });
+  window.addEventListener('pagehide',()=>{clearGesture();if(state.exportUrl)URL.revokeObjectURL(state.exportUrl);});
+  paintRange($('score'));paintRange($('zoom'));paintRange($('badgeSize'));render();
+})();
+
+</script>
 </body></html>
